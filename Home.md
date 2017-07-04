@@ -10,9 +10,9 @@ Features:
   - a.b.c.d/netmask (like 1.2.3.0/255.255.255.0)
 
 - it also supports abbreviations like:
- - a.b (like 10.1 which is 10.0.0.1)
- - a.b.c (like 10.1.1 which is 10.1.0.1)
- - the above can also include /prefix or /netmask
+  - a.b (like 10.1 which is 10.0.0.1)
+  - a.b.c (like 10.1.1 which is 10.1.0.1)
+  - the above can also include /prefix or /netmask
 
 - can read any kind of IP ranges (one per line):
   - a.b.c.d - e.f.g.h (like 1.2.3.0 - 1.2.3.255)
