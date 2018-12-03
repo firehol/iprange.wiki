@@ -25,6 +25,8 @@ Features:
 
 - abbreviations, prefixes and masks may also appear on the same line (like 1.2.2.0/24 - 1.2.3.0/255.255.255.0)
 
+- IPs can also be given in numeric format (as integers)
+
 - all of the above formats can coexist in the same file
 
 - it can read from stdin and / or any number of files given on the command line
